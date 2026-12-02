@@ -10,7 +10,7 @@ redirect_from:
 
 My name is Jiuhong Xiao. I am currently pursuing my Ph.D. at the [Agile Robotics and Perception Lab (ARPL)](https://wp.nyu.edu/arpl/){:target="_blank"}, Tandon School of Engineering, New York University, under the guidance of [Prof. Giuseppe Loianno](https://engineering.nyu.edu/faculty/giuseppe-loianno){:target="_blank"}. Since November 2025, I have also been a Visiting Student Researcher in the Department of Electrical Engineering and Computer Sciences (EECS) at the University of California, Berkeley, continuing my research with Prof. Loianno. My research focuses on addressing the challenges of **multi-modal image alignment** and **data synthesis** for applications in **robotic perception and localization** systems.
 
-I expect to graduate in Spring 2027, and **I am currently on the job market** for full-time Computer Vision Engineer, Machine Learning Engineer, Applied Scientist, and Research Scientist roles. Please feel free to reach out!
+**I am currently on the job market for full-time Computer Vision Engineer, Machine Learning Engineer, Applied Scientist, and Research Scientist roles. Please feel free to reach out!**
 
 I hold a master's degree in Computer Science from New York University. In the summer of 2020, I worked as a research assistant under [Prof. Alfredo Canziani](https://atcold.github.io/){:target="_blank"} and [Prof. Yann LeCun](https://yann.lecun.com/){:target="_blank"}, focusing on autonomous driving perception and control projects. After graduating with my master's degree, I joined Amazon as an applied scientist, where I contributed to the development of the [Just Walk Out (JWO)](https://www.justwalkout.com/){:target="_blank"} technology. I also completed multiple internships at Amazon, working on the Amazon One and Amazon DashCart projects.
 
@@ -76,7 +76,6 @@ Ground-view geo-localization focuses on matching street-level or ground-perspect
     <li><strong>Nov 2024</strong>: <a href="https://arxiv.org/abs/2308.00090" target="_blank" rel="noopener noreferrer">Paper</a> accepted at WACV 2025.</li>
     <li><strong>Aug 2024</strong>: <a href="https://arxiv.org/abs/2405.20470" target="_blank" rel="noopener noreferrer">Paper</a> accepted to IEEE Robotics and Automation Letters (RA-L).</li>
     <li><strong>Jan 2024</strong>: <a href="https://arxiv.org/abs/2310.04781" target="_blank" rel="noopener noreferrer">Paper</a> accepted at ICRA 2024.</li>
-    <li><strong>Oct 2023</strong>: <a href="https://arxiv.org/abs/2310.04781" target="_blank" rel="noopener noreferrer">Paper</a> featured on <a href="https://spectrum.ieee.org/video-friday-strandbeest-2" target="_blank" rel="noopener noreferrer">IEEE Spectrum</a>.</li>
     <li><strong>Jun 2023</strong>: <a href="https://arxiv.org/abs/2306.02994" target="_blank" rel="noopener noreferrer">Paper</a> accepted at IROS 2023.</li>
     <li><strong>Sep 2022</strong>: Joined the Agile Robotics and Perception Lab.</li>
   </ul>
