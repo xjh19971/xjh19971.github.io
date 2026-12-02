@@ -12,7 +12,7 @@ My name is Jiuhong Xiao. I am currently pursuing my Ph.D. at the [Agile Robotics
 
 I hold a master's degree in Computer Science from New York University. In the summer of 2020, I worked as a research assistant under [Prof. Alfredo Canziani](https://atcold.github.io/){:target="_blank"} and [Prof. Yann LeCun](https://yann.lecun.com/){:target="_blank"}, focusing on autonomous driving perception and control projects. After graduating with my master's degree, I joined Amazon as an applied scientist, where I contributed to the development of the [Just Walk Out (JWO)](https://www.justwalkout.com/){:target="_blank"} technology. I also completed multiple internships at Amazon, working on the Amazon One and Amazon DashCart projects.
 
-Prior to that, I earned my bachelor's degree in Engineering from the Department of Automation at the University of Science and Technology Beijing. In my final undergraduate year, I served as a research assistant at the [Intelligent Biomimetic Design Laboratory (IBDLab)](http://en.ibdl.pku.edu.cn/){:target="_blank"}, Peking University, working on my undergraduate thesis.
+Prior to that, I earned my B.Eng. from the University of Science and Technology Beijing. In my final undergraduate year, I served as a research assistant at the [Intelligent Biomimetic Design Laboratory (IBDLab)](http://en.ibdl.pku.edu.cn/){:target="_blank"}, Peking University, working on my undergraduate thesis.
 
 ---
 
@@ -53,6 +53,7 @@ Ground-view geo-localization focuses on matching street-level or ground-perspect
 <div class="aboutme-news">
   <ul style="list-style-type: square;">
     <li><strong>Dec 2026</strong>: <a href="https://arxiv.org/abs/2612.00863" target="_blank" rel="noopener noreferrer">Paper</a> accepted at the WACV 2027 Physical Retail AI Workshop (PRAW).</li>
+    <li><strong>May 2026</strong>: Returned to Amazon as an Applied Scientist Intern.</li>
     <li><strong>Jan 2026</strong>: <a href="https://www.arxiv.org/abs/2507.03831" target="_blank" rel="noopener noreferrer">Paper</a> accepted at ICRA 2026.</li>
     <li><strong>Nov 2025</strong>: Started as a Visiting Student Researcher at UC Berkeley.</li>
     <li><strong>Oct 2025</strong>: Received the NeurIPS 2025 Scholar Award (Travel Grant).</li>
