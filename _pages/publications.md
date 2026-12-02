@@ -15,12 +15,14 @@ For the latest list of publications, please visit my <a href="https://scholar.go
 
 <li>
 <div class="title">Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search</div>
+<div class="description"><u>J. Xiao</u>, N. Zhang, A. Bojko, G. Loianno</div>
+<div class="description"><em>Under Review</em></div>
 </li>
 
 <li>
 <div class="title">M3GD: Multi-Modal Multi-View Geometric Diffusion for Camera&ndash;LiDAR Novel View Synthesis</div>
 <div class="description">Y. Zhou*, <u>J. Xiao</u>*, S. Ye, L. Quang, C. Nieto-Granda, G. Loianno</div>
-<div class="description"><em>Under review at IEEE Transactions on Robotics (T-RO)</em></div>
+<div class="description"><em>Under Review</em></div>
 <div class="description">
   <a href="https://arxiv.org/abs/2609.30056">Paper</a>
 </div>
