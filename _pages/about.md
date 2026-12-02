@@ -22,7 +22,7 @@ Prior to that, I earned my bachelor's degree in Engineering from the Department 
 <img src="/assets/gif/1.gif" alt="UAV Satellite-Thermal Geo-localization" style="width:100%">
 <img src="/assets/gif/2.gif" alt="UAV Satellite-Thermal Geo-localization" style="width:100%">
 
-Multi-modal image alignment is critical for UAV thermal geo-localization, especially in nighttime scenarios where GPS may be unavailable. Our research focuses on aligning onboard thermal imagery with reference satellite maps, leveraging techniques such as image matching, homography-based alignment, and uncertainty estimation. These approaches enable real-time, robust localization across a wide range of challenging environments even trained with limited multi-modal paired data.
+Multi-modal image alignment is critical for UAV thermal geo-localization, especially in nighttime scenarios where GPS may be unavailable. Our research focuses on aligning onboard thermal imagery with reference satellite maps, leveraging techniques such as image matching, homography-based alignment, and uncertainty estimation. These approaches enable real-time, robust localization across a wide range of challenging environments even when trained with limited multi-modal paired data.
 
 **Related Research:**  
 - **STGL (Image Matching):** [Project](https://xjh19971.github.io/STGL/)  
@@ -52,6 +52,7 @@ Ground-view geo-localization focuses on matching street-level or ground-perspect
 
 <div class="aboutme-news">
   <ul style="list-style-type: square;">
+    <li><strong>Dec 2026</strong>: <a href="https://arxiv.org/abs/2612.00863" target="_blank" rel="noopener noreferrer">Paper</a> accepted at the WACV 2027 Physical Retail AI Workshop (PRAW).</li>
     <li><strong>Jan 2026</strong>: <a href="https://www.arxiv.org/abs/2507.03831" target="_blank" rel="noopener noreferrer">Paper</a> accepted at ICRA 2026.</li>
     <li><strong>Nov 2025</strong>: Started as a Visiting Student Researcher at UC Berkeley.</li>
     <li><strong>Oct 2025</strong>: Received the NeurIPS 2025 Scholar Award (Travel Grant).</li>
