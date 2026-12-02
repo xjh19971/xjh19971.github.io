@@ -155,7 +155,7 @@ For the latest list of publications, please visit my <a href="https://scholar.go
 <li>
 <div class="title">Identity Preserving Loss for Learned Image Compression</div>
 <div class="description"><u>J. Xiao</u>, L. Aggarwal, P. Banerjee, M. Aggarwal, G. Medioni</div>
-<div class="description"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops</em>, 2022</div>
+<div class="description"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, New Trends in Image Restoration and Enhancement Workshop (NTIRE)</em>, 2022</div>
 <div class="description">
   <a href="https://arxiv.org/pdf/2204.10869.pdf">Paper</a>
 </div>
