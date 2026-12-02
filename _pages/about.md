@@ -8,7 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-My name is Jiuhong Xiao. I am currently pursuing my Ph.D. at the [Agile Robotics and Perception Lab (ARPL)](https://wp.nyu.edu/arpl/){:target="_blank"}, Tandon School of Engineering, New York University, under the guidance of [Prof. Giuseppe Loianno](https://engineering.nyu.edu/faculty/giuseppe-loianno){:target="_blank"}. My research focuses on addressing the challenges of **multi-modal image alignment** and **data synthesis** for applications in **robotic perception and localization** systems.
+My name is Jiuhong Xiao. I am currently pursuing my Ph.D. at the [Agile Robotics and Perception Lab (ARPL)](https://wp.nyu.edu/arpl/){:target="_blank"}, Tandon School of Engineering, New York University, under the guidance of [Prof. Giuseppe Loianno](https://engineering.nyu.edu/faculty/giuseppe-loianno){:target="_blank"}. Since November 2025, I have also been a Visiting Student Researcher in the Department of Electrical Engineering and Computer Sciences (EECS) at the University of California, Berkeley, continuing my research with Prof. Loianno. My research focuses on addressing the challenges of **multi-modal image alignment** and **data synthesis** for applications in **robotic perception and localization** systems.
+
+I expect to graduate in Spring 2027, and **I am currently on the job market** for full-time Computer Vision Engineer, Machine Learning Engineer, Applied Scientist, and Research Scientist roles. Please feel free to reach out!
 
 I hold a master's degree in Computer Science from New York University. In the summer of 2020, I worked as a research assistant under [Prof. Alfredo Canziani](https://atcold.github.io/){:target="_blank"} and [Prof. Yann LeCun](https://yann.lecun.com/){:target="_blank"}, focusing on autonomous driving perception and control projects. After graduating with my master's degree, I joined Amazon as an applied scientist, where I contributed to the development of the [Just Walk Out (JWO)](https://www.justwalkout.com/){:target="_blank"} technology. I also completed multiple internships at Amazon, working on the Amazon One and Amazon DashCart projects.
 
@@ -19,8 +21,14 @@ Prior to that, I earned my B.Eng. from the University of Science and Technology 
 ## Research
 
 ### UAV Satellite-Thermal Geo-localization
-<img src="/assets/gif/1.gif" alt="UAV Satellite-Thermal Geo-localization" style="width:100%">
-<img src="/assets/gif/2.gif" alt="UAV Satellite-Thermal Geo-localization" style="width:100%">
+<video autoplay loop muted playsinline preload="metadata" poster="/assets/video/1.jpg" style="width:100%" aria-label="UAV Satellite-Thermal Geo-localization">
+  <source src="/assets/video/1.webm" type="video/webm">
+  <source src="/assets/video/1.mp4" type="video/mp4">
+</video>
+<video autoplay loop muted playsinline preload="metadata" poster="/assets/video/2.jpg" style="width:100%" aria-label="UAV Satellite-Thermal Geo-localization">
+  <source src="/assets/video/2.webm" type="video/webm">
+  <source src="/assets/video/2.mp4" type="video/mp4">
+</video>
 
 Multi-modal image alignment is critical for UAV thermal geo-localization, especially in nighttime scenarios where GPS may be unavailable. Our research focuses on aligning onboard thermal imagery with reference satellite maps, leveraging techniques such as image matching, homography-based alignment, and uncertainty estimation. These approaches enable real-time, robust localization across a wide range of challenging environments even when trained with limited multi-modal paired data.
 
